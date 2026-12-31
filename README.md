@@ -1,37 +1,27 @@
 # Saka Calendar
 
-An illustrated, offline Indian National Calendar for Android. Explore the Indian calendar, seasonal artwork and festivals without an account or advertising.
+An illustrated Indian National Calendar for Android. Discover the beauty of twelve Indian seasons, browse the Saka months, and keep personal notes. No accounts, ads or analytics.
 
 ## Download
 
-**[⬇️ Download Saka Calendar for Android](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases/latest/download/Saka-Calendar.apk)**
+**[⬇️ Download the latest Android APK](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases/latest/download/Saka-Calendar.apk)**
 
-Requires Android 8.0 or later. This is the signed, stable Android app.
+Android 8.0+ · Signed stable release · [All versions](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases)
 
-[Release history and checksums](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases) · [Latest checksum](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases/latest/download/SHA256SUMS)
+## Features
 
-## What you can do
+- Hindi and English, seasonal illustrations and today's date.
+- Swipe between months, jump to any year and explore selected festivals.
+- Personal date notes stored on your device.
+- Calendar works offline; internet is only needed for update checks and downloads.
 
-- Browse Saka months and years, with 12 original seasonal illustrations.
-- Switch between Hindi and English, and return to today's date in one tap.
-- Swipe through months, jump to a month or year, and view selected national holidays and festivals.
-- Add private notes to individual dates. Your notes and settings stay on your device.
-- Use the calendar offline. There are no accounts, ads or analytics. Update checks use the internet; the rest of the calendar works offline.
+## Install & update
 
-Festival coverage is a selection; observance dates may vary by region.
+Open the downloaded APK and follow Android's installation prompts. You may need to allow installation from your browser. To update, install over your existing app; **do not uninstall it**, as that may erase your notes.
 
-## Install or update
+From v1.5, optional foreground update checks and a manual **Check for updates** are available. Downloads require your consent and Android's confirmation. The APK is kept temporarily in app cache and cleaned up after installation, cancellation or later cleanup.
 
-1. Download the APK using the button above and open it on your Android device.
-2. Android may ask you to temporarily allow installation from your browser or file manager. Continue only if you downloaded this official APK.
-3. Follow Android's installation confirmation.
+## Verify the download
 
-If you already have the signed Saka Calendar app, **install the new APK over the existing app**. Do not uninstall it or clear its data; doing so can delete your notes.
+Compare the APK's SHA-256 hash with the [checksum](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases/latest/download/SHA256SUMS) for that same release.
 
-From version 1.5, the app can check for updates when opened (you can disable this in Settings), and also offers a manual **Check for updates** option. A newer version is downloaded only with your consent, verified, and presented to Android's normal installer. The temporary download is stored in app cache and cleaned up on completion, cancellation, or a later cleanup. The app does not install updates silently.
-
-## Verify a download (optional)
-
-Every signed release includes a SHA-256 checksum in `SHA256SUMS`. Compare the downloaded APK's hash with the checksum from the **same release**. The matching hash confirms the file is identical to the published installer.
-
-This repository is the official Android download location.
