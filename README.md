@@ -8,6 +8,8 @@ An illustrated Indian National Calendar for Android. Discover the beauty of twel
 
 Android 8.0+ · Signed stable release · [All versions](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases)
 
+**Optional:** [Flutter Android preview (ARM64)](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases/download/flutter-preview/Saka-Calendar-Flutter-arm64-v8a-release.apk). Installs separately from the stable app, with separate notes and settings. [Preview checksums](https://github.com/Abilash-AvantGarde/saka-calendar-releases/releases/tag/flutter-preview).
+
 ## Features
 
 - Hindi and English, seasonal illustrations and today's date.
